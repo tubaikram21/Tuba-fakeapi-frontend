@@ -1,0 +1,169 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap');
+
+/* Footer */
+.footer {
+  background-color: #083f46;
+  color: white;
+  margin-top: 50px;
+  width: 100%;
+}
+
+.footer-container {
+  width: 90%;
+  margin: auto;
+  padding: 50px 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.footer-section {
+  width: 23%;
+}
+
+/* Logo */
+.footer-section h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 45px;
+  margin-bottom: 15px;
+  color: #C4B5FD;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.footer-section h2:hover {
+  transform: scale(1.08);
+  color: #E0D7FF;
+}
+
+/* Headings */
+.footer-section h3 {
+  color: #36d6e7;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+/* Paragraph */
+.footer-section p {
+  color: #d9eeee;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* Links */
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section li {
+  margin-bottom: 12px;
+  cursor: pointer;
+  color: #d9eeee;
+  transition: 0.3s;
+}
+
+.footer-section li:hover {
+  color: #36d6e7;
+  padding-left: 5px;
+}
+
+/* Bottom Footer */
+.footer-bottom {
+  border-top: 1px solid #27666d;
+  text-align: center;
+  padding: 18px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #b9d4d6;
+  font-size: 14px;
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+
+  .footer-container {
+    width: 90%;
+    flex-wrap: wrap;
+    gap: 35px;
+  }
+
+  .footer-section {
+    width: 45%;
+  }
+
+  .footer-section h2 {
+    font-size: 40px;
+  }
+
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+  .footer {
+    margin-top: 30px;
+  }
+
+  .footer-container {
+    width: 90%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 35px 0;
+  }
+
+  .footer-section {
+    width: 100%;
+  }
+
+  .footer-section h2 {
+    font-size: 38px;
+  }
+
+  .footer-section h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .footer-section p {
+    font-size: 14px;
+  }
+
+  .footer-section li {
+    font-size: 14px;
+  }
+
+  .footer-bottom {
+    padding: 15px 10px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+}
+
+/* Extra Small Mobile */
+@media (max-width: 350px) {
+
+  .footer-container {
+    width: 92%;
+  }
+
+  .footer-section h2 {
+    font-size: 32px;
+  }
+
+  .footer-section h3 {
+    font-size: 17px;
+  }
+
+}
